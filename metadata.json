@@ -1,0 +1,6 @@
+{
+  "name": "ReviewProof",
+  "description": "Evidence-driven AI code review benchmarking, normalization, ground-truth evaluation, and statistical verification platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
